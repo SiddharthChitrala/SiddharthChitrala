@@ -1,48 +1,39 @@
-<div align="center">
+# Hi, I'm Sai Siddharth 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=210&section=header&text=Sai%20Siddharth&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%E2%86%92%20Data%20Science%20%26%20AI&descAlignY=58&descSize=18" width="100%" alt="Sai Siddharth, software developer moving into data science and AI" />
+**MSc Data Science student at Aston University · Software developer · Based in Coventry, UK**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=MSc+Data+Science+%40+Aston+University;Python+%7C+Data+%7C+Machine+Learning;Open+to+UK+graduate+roles+and+internships" alt="MSc Data Science at Aston, open to UK graduate roles and internships" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sai-siddharth-kumar-chitrala/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://siddharthchitrala.github.io)
 
-<br/>
+I have a software development background and a Computer Science degree, and I'm now studying data science. I'm looking for **graduate, junior and internship roles in the UK** in data science, AI/ML, data engineering, data analysis or Python development, as well as research opportunities.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sai-siddharth-kumar-chitrala/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://siddharthchitrala.github.io)
+---
 
-</div>
+## 🚀 Featured work
 
-## 👨‍💻 About me
+| Project | Explore |
+| --- | --- |
+| **ReleaseGuard-AI** <!-- add one line: what problem it solves and what you built --> | [View repository](https://github.com/SiddharthChitrala/ReleaseGuard-AI) |
+| **AirPollutionResearch** <!-- add one line: question, data and main finding --> | [View repository](https://github.com/SiddharthChitrala/AirPollutionResearch) |
 
-- 🎓 Studying **MSc Data Science** at Aston University
-- 💼 Previously **Associate Software Developer** at BlockForTrust
-- 📍 Based in **Coventry, UK**
-- 🔎 Looking for **data science, AI/ML, data engineering, data analysis and Python** roles
-- 📄 Research interest: **PM2.5 air pollution and life expectancy**
+📄 **Research:** a paper on PM2.5 air pollution and life expectancy.
 
-## 🚀 Featured projects
+## 🛠️ Toolkit
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6E40C9?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data%20Science-0B7A75?style=flat-square)
 
-<a href="https://github.com/SiddharthChitrala/ReleaseGuard-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SiddharthChitrala&repo=ReleaseGuard-AI&theme=tokyonight&hide_border=true" alt="ReleaseGuard-AI" /></a>
-<a href="https://github.com/SiddharthChitrala/AirPollutionResearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SiddharthChitrala&repo=AirPollutionResearch&theme=tokyonight&hide_border=true" alt="AirPollutionResearch" /></a>
+## 💼 Experience
 
-</div>
+- **Associate Software Developer**, BlockForTrust (Aug 2024 – Jun 2025)
+- **Software Developer Intern**, SmartInternz (Dec 2022 – Jun 2024)
 
-## 📊 GitHub activity
+## 🎓 Education
 
-<div align="center">
+- **MSc Data Science**, Aston University (2026 – 2027)
+- **BE/BTech Computer Science and Engineering**, Anurag Group of Institutions, India (2018 – 2022)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SiddharthChitrala&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddharthChitrala&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+---
 
-</div>
-
-<div align="center">
-
-### 🤝 Let's connect
-
-I'm happy to talk about data, AI and opportunities in the UK.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=110&section=footer" width="100%" alt="" />
-
-</div>
+📫 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/sai-siddharth-kumar-chitrala/).
